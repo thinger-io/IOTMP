@@ -31,7 +31,7 @@ IoTMP is optimized for **resource-constrained devices** (sensors, microcontrolle
 * **Built-in security**\
   Secure communication through **username/password authentication** combined with **SSL/TLS encryption**.
 * **Multi-language support**\
-  Reference implementations are available for **Arduino, C++, and more comming.**&#x20;
+  Reference implementations are available for **Arduino, C++, and more coming.**&#x20;
 
 ### Use Cases
 
